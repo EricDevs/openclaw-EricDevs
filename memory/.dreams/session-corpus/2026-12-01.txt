@@ -1,0 +1,1 @@
+[main/sessions/main/984913f6-9be8-4c4f-a7b9-8248d79a4727#L20] User: ⚠️ Automation "Proactive check (main)" was auto-disabled after 10 consecutive run failures. Cause: unknown Fix the underlying cause, then run `openclaw automations enable 9df81a55-6d4f-44ed-81ac-672cbfeb2170` to re-enable it.

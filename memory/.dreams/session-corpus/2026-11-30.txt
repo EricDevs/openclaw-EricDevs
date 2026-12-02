@@ -1,0 +1,13 @@
+[main/sessions/main/982172db-7d05-470f-97e6-e3bceee1a261#L2] User: estas funcionando?
+[main/sessions/main/982172db-7d05-470f-97e6-e3bceee1a261#L4] User: hola estas ?
+[main/sessions/main/982172db-7d05-470f-97e6-e3bceee1a261#L6] User: hola, estas funcionando?
+[main/sessions/main/982172db-7d05-470f-97e6-e3bceee1a261#L12] User: hola, funcionas?
+[main/sessions/main/984913f6-9be8-4c4f-a7b9-8248d79a4727#L3] User: hola, estas funcionando?
+[main/sessions/main/984913f6-9be8-4c4f-a7b9-8248d79a4727#L11] User: hola estas funcionando?
+[main/sessions/main/984913f6-9be8-4c4f-a7b9-8248d79a4727#L13] User: /login
+[main/sessions/main/984913f6-9be8-4c4f-a7b9-8248d79a4727#L14] Assistant: Choose a provider to sign in: Copilot: `/login oauth/github-copilot/copilot` MiniMax: `/login oauth/minimax/minimax` OpenAI: `/login oauth/openai/openai` OpenCode Go: `/login oauth/opencode-go/opencode` OpenRouter: `/login oauth/openrouter/openrouter` xAI (Grok): `/log
+[main/sessions/main/984913f6-9be8-4c4f-a7b9-8248d79a4727#L16] User: hola, estas funcionando?
+[main/sessions/main/b8b488c9-dbd5-4ef8-ad56-cc9c6eebcdf6#L6] User: Hola, funcionas?
+[main/sessions/main/b8b488c9-dbd5-4ef8-ad56-cc9c6eebcdf6#L12] Assistant: ¡Sí, funciono! ¿En qué te ayudo?
+[main/sessions/main/b8b488c9-dbd5-4ef8-ad56-cc9c6eebcdf6#L13] User: como te llamas?
+[main/sessions/main/b8b488c9-dbd5-4ef8-ad56-cc9c6eebcdf6#L15] Assistant: Soy tu asistente de OpenClaw. Todavía no tengo un nombre propio configurado.
